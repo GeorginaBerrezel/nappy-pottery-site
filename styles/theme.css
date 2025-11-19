@@ -1,0 +1,29 @@
+:root {
+  --font-base: 'Inter', sans-serif;
+
+  --color-bg: #faf8f5;
+  --color-text: #1c1b1a;
+  --color-accent: #d7a989;
+  --color-accent-dark: #b88768;
+
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.2rem;
+  --space-4: 1.8rem;
+  --space-5: 2.4rem;
+
+  --radius-base: 6px;
+
+  --max-width: 1200px;
+  --header-height: 70px;
+}
+
+/* Dark mode auto */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1a1918;
+    --color-text: #faf8f5;
+    --color-accent: #e3bfa7;
+    --color-accent-dark: #c19c83;
+  }
+}

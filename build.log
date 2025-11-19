@@ -1,0 +1,49 @@
+
+> atelier-des-gourmets@1.0.0 build
+> next build
+
+   ▲ Next.js 16.0.1 (Turbopack)
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 2 errors:
+./lib/seo.ts:4:85
+Parsing ecmascript source code failed
+[0m [90m 2 |[39m [36mimport[39m { site } [36mfrom[39m [32m"./site"[39m[33m;[39m
+ [90m 3 |[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m base [33m=[39m process[33m.[39menv[33m.[39m[33mNEXT_PUBLIC_SITE_URL[39m [33m||[39m site[33m.[39murl [33m||[39m [32m"http://localhost:3000"[39m[37m[41m[1m\[22m[49m[39m[33m;[39m
+ [90m   |[39m                                                                                     [31m[1m^[22m[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mexport[39m [36mconst[39m defaultMetadata[33m:[39m [33mMetadata[39m [33m=[39m {
+ [90m 7 |[39m   metadataBase[33m:[39m [36mnew[39m [33mURL[39m(base)[33m,[39m[0m
+
+Expected a semicolon
+
+Import trace:
+  Server Component:
+    ./lib/seo.ts
+    ./app/layout.tsx
+
+
+./lib/seo.ts:4:85
+Parsing ecmascript source code failed
+[0m [90m 2 |[39m [36mimport[39m { site } [36mfrom[39m [32m"./site"[39m[33m;[39m
+ [90m 3 |[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m base [33m=[39m process[33m.[39menv[33m.[39m[33mNEXT_PUBLIC_SITE_URL[39m [33m||[39m site[33m.[39murl [33m||[39m [32m"http://localhost:3000"[39m[37m[41m[1m\[22m[49m[39m[33m;[39m
+ [90m   |[39m                                                                                     [31m[1m^[22m[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mexport[39m [36mconst[39m defaultMetadata[33m:[39m [33mMetadata[39m [33m=[39m {
+ [90m 7 |[39m   metadataBase[33m:[39m [36mnew[39m [33mURL[39m(base)[33m,[39m[0m
+
+Expected unicode escape
+
+Import trace:
+  Server Component:
+    ./lib/seo.ts
+    ./app/layout.tsx
+
+
+    at <unknown> (./lib/seo.ts:4:85)
+    at <unknown> (./lib/seo.ts:4:85)
